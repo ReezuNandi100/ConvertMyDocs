@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+venv/
+worker/venv/
+# (Wait, user might want requirements.txt committed? Yes. But venv should be ignored)
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node
+.npm
+.DS_Store
+
+# Temporary
+tmp/
+worker/test_files/
+worker/result_*.pdf
+worker/result_*.zip
+worker/page_*.jpg
+backend/result.pdf
+backend/result_*.pdf
+backend/convertmydocs_uploads/
+
+# Output
+*.log

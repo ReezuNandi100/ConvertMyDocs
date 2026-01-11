@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+Pillow
+pdf2image
+pdf2docx
+pandas
+openpyxl
+# We assume libreoffice is installed on the system as per prompt
